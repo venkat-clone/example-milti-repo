@@ -3,7 +3,10 @@
 	url = https://github.com/venkat-clone/post-dao.git
 [submodule "post/module"]
 	path = post/module
-	url = https://github.com/username/post-module-repo.git
+	url = https://github.com/venkat-clone/post-module.git
 [submodule "post/service"]
 	path = post/service
-	url = https://github.com/username/post-service-repo.git
+	url = https://github.com/venkat-clone/post-service.git
+[submodule "core/orm"]
+	path = core/orm
+	url = https://github.com/venkat-clone/orm.git
