@@ -1,0 +1,9 @@
+[submodule "post/dao"]
+	path = post/dao
+	url = https://github.com/venkat-clone/post-dao.git
+[submodule "post/module"]
+	path = post/module
+	url = https://github.com/username/post-module-repo.git
+[submodule "post/service"]
+	path = post/service
+	url = https://github.com/username/post-service-repo.git
